@@ -1353,7 +1353,7 @@ ixl_add_filter(struct ixl_vsi *vsi, const u8 *macaddr, s16 vlan)
  * Adds MAC/VLAN filter for each VLAN configured on the interface
  * if there is enough HW filters. Otherwise adds a single filter
  * for all tagged and untagged frames to allow all configured VLANs
- * to recieve traffic.
+ * to receive traffic.
  */
 void
 ixl_add_vlan_filters(struct ixl_vsi *vsi, const u8 *macaddr)
